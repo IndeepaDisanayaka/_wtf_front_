@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --black: #111111;
+  --smooth-green: #ACFF40;
+  --purple: #5B24FF;
+  --grey: #F2F2F2;
+  --stroke: #BABABA;
+
+}
+
+@media (prefers-color-scheme: default) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
